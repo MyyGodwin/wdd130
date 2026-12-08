@@ -22,6 +22,27 @@ header, main, footer {
 width: 840px;
 margin: 0 auto;
 }
+header {
+display: grid;
+grid-template-columns: 120px 1fr;
+align-items: center;
+background-color: var(--primary-color);
+padding: 16px;
+}
+header img {
+width: 100px;
+height: auto;
+}
+header nav {
+display: flex;
+justify-content: flex-end;
+gap: 16px;
+}
+header nav a {
+color: white;
+text-decoration: none;
+font-weight: bold;
+}
 
 h1, h2 {
 font-family: var(--heading-font);
@@ -85,4 +106,27 @@ border-radius: 10px;
 
 figcaption {margin-top: 5px;
 font-weight: bold;
+}
+
+footer {
+display: flex;
+justify-content: space-between;
+align-items: center;
+background-color: var(--primary-color);
+color: #fff;
+padding: 1rem;
+}
+
+footer p {
+margin: 0;
+color: #fff;
+}
+
+footer nav {
+display: flex;
+gap: 1rem;
+}
+.sociallinks a {
+color: white;
+text-decoration: none;
 }
